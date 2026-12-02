@@ -396,10 +396,11 @@ def run_copilot():
 
 if __name__ == "__main__":
 
-    mock_llm.reset()
-
     try:
+        mock_llm.reset()
         run_copilot()
 
-    except Exception as error:
-        print("\nError:", error)
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
+

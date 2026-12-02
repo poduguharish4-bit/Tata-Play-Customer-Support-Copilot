@@ -100,12 +100,13 @@ def _extract(msgs):
     return _json.dumps(rec)
 
 
+
 PARAPHRASE = [
     (r"top-?up|topped up|top up", "recharge"),
     (r"\bmoney\b", "amount"),
     (r"\bback\b", "returned"),
     (r"\bcancel(?:lation)?\b", "closure"),
-(r"\bsubscription\b", "subscriber"),
+    (r"\bsubscription\b", "subscriber"),
     (r"\bdeducted\b", "debited"),
     (r"\bback to back\b", "another"),
     (r"\bget it back\b", "returned"),
@@ -119,15 +120,13 @@ PARAPHRASE = [
     (r"breaking up|freezing", "pixelation"),
     (r"\bpicture\b", "signal")
 ]
-PARAPHRASE = {
-    "cancel(?:lation)?": "closure",
-    "subscription": "subscriber"
-}
+
 def _paraphrase(question):
-    """A small paraphrase table: lets the mock match a question to a policy sentence worded differently, as a real model would."""
+    """A small paraphrase table."""
     for pat, rep in PARAPHRASE:
         question = re.sub(pat, rep, question, flags=re.I)
     return question
+
 
 
 
