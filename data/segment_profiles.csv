@@ -1,0 +1,5 @@
+customer_segment,total_customers,avg_tenure,avg_recharge,avg_viewing_hours,avg_support_calls,churn_rate
+0,810,14.78,393.81,9.34,0.86,19.0
+1,480,35.03,900.2,34.52,1.75,11.0
+2,374,14.72,401.31,10.61,3.93,53.0
+3,736,26.64,592.87,21.68,1.49,15.0
